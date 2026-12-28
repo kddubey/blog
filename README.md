@@ -14,8 +14,8 @@ Mostly simulations for some questions and answers on
 [`train_on_test_features`](./train_on_test_features): For high rank data and a small
 test set, train a PCA on test set features to boost test set performance!
 
-[`other/precision_drop.ipynb`](./other/precision_drop.ipynb): An answer to: why did
-precision drop in production?
+[`other/precision_drop.ipynb`](./other/precision_drop.ipynb): Why did precision drop in
+production?
 
 [[post]](https://stats.stackexchange.com/q/623900/337906)
 [`other/negative_vs_downsampling.ipynb`](./other/negative_vs_downsampling.ipynb): What's
@@ -23,8 +23,8 @@ the need to formulate negative sampling for contrastive training? (not done). Al
 investigated in https://github.com/kddubey/mpnrl.
 
 [[post]](https://stats.stackexchange.com/a/623015/337906)
-[`other/auprc.ipynb`](./other/auprc.ipynb): Demonstrate that integral approximators are
-trying to hurt you.
+[`other/auprc.ipynb`](./other/auprc.ipynb): Estimating average precision from a subset
+of the negatives is biased upward.
 
 [[post]](https://stats.stackexchange.com/a/570680/337906)
 [`select_on_test.ipynb`](./select_on_test.ipynb): Demonstrate that a model can
