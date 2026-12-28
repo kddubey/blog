@@ -23,8 +23,8 @@ the need to formulate negative sampling for contrastive training? (not done). Al
 investigated in https://github.com/kddubey/mpnrl.
 
 [[post]](https://stats.stackexchange.com/a/623015/337906)
-[`auprc.ipynb`](./auprc.ipynb): Demonstrate that integral approximators are trying to
-hurt you.
+[`other/auprc.ipynb`](./other/auprc.ipynb): Demonstrate that integral approximators are
+trying to hurt you.
 
 [[post]](https://stats.stackexchange.com/a/570680/337906)
 [`select_on_test.ipynb`](./select_on_test.ipynb): Demonstrate that a model can
