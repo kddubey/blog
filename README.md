@@ -29,6 +29,3 @@ trying to hurt you.
 [[post]](https://stats.stackexchange.com/a/570680/337906)
 [`select_on_test.ipynb`](./select_on_test.ipynb): Demonstrate that a model can
 simultaneously be selected and evaluated on a test set.
-
-[`other/db_sampling_rate.ipynb`](./other/db_sampling_rate.ipynb): Calculate a sampling
-rate for a database query.
